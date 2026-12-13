@@ -3,26 +3,28 @@
   <img src="./assets/sher-ali.gif" alt="Sher Ali Saleem, Lahore, Pakistan" width="1000" />
 </picture>
 
-I study AI at the University of Central Punjab in Lahore. At [Intellivision](https://intellivision.dev/), I work on voice agents, business automations, and custom software.
+I build voice agents and business automation at [Intellivision](https://intellivision.dev/) and study AI at the University of Central Punjab in Lahore.
 
-[LinkedIn](https://www.linkedin.com/in/sheralisaleem/) · [All repositories](https://github.com/sheralisaleem?tab=repositories)
+[LinkedIn](https://www.linkedin.com/in/sheralisaleem/) · [GitHub repositories](https://github.com/sheralisaleem?tab=repositories)
 
-## Projects
+## Featured project
 
-**[ShopManager](https://github.com/sheralisaleem/ShopManager)**  
-A local-first POS for retail and wholesale. Sell by the piece or carton, track what customers owe, and check profit and cash flow. The Flutter companion works offline and syncs when it can reach the desktop. [See a report with sample data](https://github.com/sheralisaleem/ShopManager/blob/main/docs/screenshots/reports-sales-breakdown.png).  
-`C# / Blazor / SQLite / Flutter`
+### ShopManager · Local-first point of sale
 
-**[Deep-RPS](https://github.com/sheralisaleem/rock-paper-scissors-cnn)**  
-Rock-paper-scissors against your webcam. I trained the CNN from scratch. MediaPipe crops the hand before inference; OpenCV runs the game. The training notebook and game client are both in the repo.  
-`PyTorch / MediaPipe / OpenCV`
+I built ShopManager for retailers and wholesalers who sell by the piece or carton and keep a *khata* (customer ledger). A partial payment at checkout leaves the remaining balance in the customer's ledger. The Flutter companion stores data in SQLite and syncs when it can reach the desktop over the local network.
 
-**[Smart Food Delivery Agents](https://github.com/sheralisaleem/smart-food-delivery-agents)**  
-Seven agents, one delivery-routing problem. The dashboard lets you compare how different decision strategies perform on the same simulation.  
-`Python / agent-based modeling`
+[![ShopManager checkout with sample inventory, a sales cart, and payment controls](https://raw.githubusercontent.com/sheralisaleem/ShopManager/main/docs/screenshots/shopmanager-smart-pos.png)](./assets/shopmanager-walkthrough.gif)
 
-**[T20 Cricket Win Predictor](https://github.com/sheralisaleem/T20-Cricket-Win-Predictor)**  
-Enter the runs needed, balls left, and wickets in hand to estimate the chasing team’s chances. The notebook trains the model; the Flask app lets you try different match situations.  
-`Python / Keras / Flask`
+[Watch the 16-second walkthrough](./assets/shopmanager-walkthrough.gif) · [Source and setup](https://github.com/sheralisaleem/ShopManager#run-locally)
 
-Also: [Streaming sales analytics with Kafka and PySpark](https://github.com/sheralisaleem/realtime-sales-analytics) · [Sequential vs. pthreads vs. OpenMP benchmark](https://github.com/sheralisaleem/parallel-compute-benchmark)
+## Applied AI projects
+
+### Deep-RPS · Webcam rock-paper-scissors
+
+I trained a five-block CNN from scratch in PyTorch and built a webcam game around it. MediaPipe isolates the hand before the model classifies the gesture. [Gameplay demo](https://github.com/sheralisaleem/rock-paper-scissors-cnn/releases/latest/download/demo.gif) · [Training notebook](https://github.com/sheralisaleem/rock-paper-scissors-cnn/blob/main/1_Data_and_Training.ipynb)
+
+### Smart Food Delivery Agents · Routing under uncertainty
+
+I compared seven routing agents on 1,000 simulated deliveries. In the seeded benchmark, the context-aware agent reached **96.5% on-time delivery** against **93.2%** for a fixed-rule baseline. [Benchmark results](https://github.com/sheralisaleem/smart-food-delivery-agents/blob/main/food_delivery_agents/results/benchmark.txt) · [Simulation and dashboard](https://github.com/sheralisaleem/smart-food-delivery-agents)
+
+**More projects** · [T20 cricket win predictor](https://github.com/sheralisaleem/T20-Cricket-Win-Predictor) · [Streaming sales analytics](https://github.com/sheralisaleem/realtime-sales-analytics) · [Parallel computing benchmark](https://github.com/sheralisaleem/parallel-compute-benchmark)
