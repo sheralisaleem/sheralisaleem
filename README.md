@@ -31,9 +31,12 @@ I trained a five-block PyTorch CNN from scratch to recognize rock, paper, and sc
 [Webcam demo](https://github.com/sheralisaleem/rock-paper-scissors-cnn#readme) · [Training notebook](https://github.com/sheralisaleem/rock-paper-scissors-cnn/blob/main/1_Data_and_Training.ipynb)
 
 <details>
-<summary>See a live prediction</summary>
+<summary>Watch the webcam demo</summary>
 
-![Deep-RPS recognizes a scissors gesture in the webcam feed](./assets/deep-rps-prediction.webp)
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/deep-rps-prediction.webp" />
+  <img src="./assets/deep-rps-demo.gif" alt="Deep-RPS identifies rock, paper, and scissors gestures in the webcam feed" width="520" loading="lazy" />
+</picture>
 
 </details>
 
@@ -44,9 +47,12 @@ I built a ball-by-ball chase simulator. Enter a match situation, play out the ne
 [Demo](https://github.com/sheralisaleem/T20-Cricket-Win-Predictor#demo) · [Model notebook](https://github.com/sheralisaleem/T20-Cricket-Win-Predictor/blob/main/cricket_model.ipynb)
 
 <details>
-<summary>See the match simulator</summary>
+<summary>Watch a cricket chase</summary>
 
-![T20 match simulator showing the chase score, ball controls, and predicted win probability](./assets/cricket-predictor.webp)
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/cricket-predictor.webp" />
+  <img src="./assets/cricket-predictor-demo.gif" alt="The T20 simulator updates the chase score and predicted win probability as deliveries are played" width="800" loading="lazy" />
+</picture>
 
 </details>
 
@@ -55,3 +61,10 @@ I built a ball-by-ball chase simulator. Enter a match situation, play out the ne
 - **[ShopManager](https://github.com/sheralisaleem/ShopManager)** · Local-first point of sale and customer ledgers for retailers and wholesalers. [Checkout-to-ledger demo](./assets/shopmanager-walkthrough.gif)
 - **[Streaming sales analytics](https://github.com/sheralisaleem/realtime-sales-analytics)** · A sales data pipeline built with Kafka and PySpark.
 - **[Parallel computing benchmark](https://github.com/sheralisaleem/parallel-compute-benchmark)** · A side-by-side comparison of sequential, pthreads, and OpenMP implementations.
+
+## GitHub activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sheralisaleem/sheralisaleem/contribution-art/contribution-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/sheralisaleem/sheralisaleem/contribution-art/contribution-snake.svg" alt="A snake eats the squares in my GitHub contributions calendar" width="840" />
+</picture>
