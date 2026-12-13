@@ -7,24 +7,20 @@ I build voice agents and business automation at [Intellivision](https://intelliv
 
 [LinkedIn](https://www.linkedin.com/in/sheralisaleem/) · [GitHub repositories](https://github.com/sheralisaleem?tab=repositories)
 
-## Featured project
+## Your move.
 
-### ShopManager · Local-first point of sale
+**Throw rock, paper, or scissors. My laptop calls your move.**
 
-I built ShopManager for retailers and wholesalers who sell by the piece or carton and keep a *khata* (customer ledger). A partial payment at checkout leaves the remaining balance in the customer's ledger. The Flutter companion stores data in SQLite and syncs when it can reach the desktop over the local network.
+[![Deep-RPS arcade artwork with rock, paper, and scissors hand gestures](./assets/deep-rps-arcade.webp)](https://github.com/sheralisaleem/rock-paper-scissors-cnn#readme)
 
-[![ShopManager checkout with sample inventory, a sales cart, and payment controls](https://raw.githubusercontent.com/sheralisaleem/ShopManager/main/docs/screenshots/shopmanager-smart-pos.png)](./assets/shopmanager-walkthrough.gif)
+Deep-RPS finds your hand with MediaPipe, classifies your throw with a five-block PyTorch CNN I trained from scratch, and overlays the prediction on your webcam feed with OpenCV. The model reached **90.32% validation accuracy** on the Moroney rock-paper-scissors dataset.
 
-[Watch the 16-second walkthrough](./assets/shopmanager-walkthrough.gif) · [Source and setup](https://github.com/sheralisaleem/ShopManager#run-locally)
+[Watch the webcam demo](https://github.com/sheralisaleem/rock-paper-scissors-cnn#readme) · [Training notebook](https://github.com/sheralisaleem/rock-paper-scissors-cnn/blob/main/1_Data_and_Training.ipynb) · [Run it locally](https://github.com/sheralisaleem/rock-paper-scissors-cnn#-getting-started)
 
-## Applied AI projects
+## More builds
 
-### Deep-RPS · Webcam rock-paper-scissors
+- **[Smart Food Delivery Agents](https://github.com/sheralisaleem/smart-food-delivery-agents)** · Seven routing agents competed on 1,000 simulated deliveries. The context-aware agent hit **96.5% on time**, against **93.2%** for a fixed-rule baseline. [Benchmark results](https://github.com/sheralisaleem/smart-food-delivery-agents/blob/main/food_delivery_agents/results/benchmark.txt)
+- **[T20 Cricket Win Predictor](https://github.com/sheralisaleem/T20-Cricket-Win-Predictor)** · Play out a chase ball by ball and watch the win probability update.
+- **[ShopManager](https://github.com/sheralisaleem/ShopManager)** · Offline point of sale and customer ledgers for wholesale and retail. [Checkout-to-ledger demo](./assets/shopmanager-walkthrough.gif)
 
-I trained a five-block CNN from scratch in PyTorch and built a webcam game around it. MediaPipe isolates the hand before the model classifies the gesture. [Gameplay demo](https://github.com/sheralisaleem/rock-paper-scissors-cnn/releases/latest/download/demo.gif) · [Training notebook](https://github.com/sheralisaleem/rock-paper-scissors-cnn/blob/main/1_Data_and_Training.ipynb)
-
-### Smart Food Delivery Agents · Routing under uncertainty
-
-I compared seven routing agents on 1,000 simulated deliveries. In the seeded benchmark, the context-aware agent reached **96.5% on-time delivery** against **93.2%** for a fixed-rule baseline. [Benchmark results](https://github.com/sheralisaleem/smart-food-delivery-agents/blob/main/food_delivery_agents/results/benchmark.txt) · [Simulation and dashboard](https://github.com/sheralisaleem/smart-food-delivery-agents)
-
-**More projects** · [T20 cricket win predictor](https://github.com/sheralisaleem/T20-Cricket-Win-Predictor) · [Streaming sales analytics](https://github.com/sheralisaleem/realtime-sales-analytics) · [Parallel computing benchmark](https://github.com/sheralisaleem/parallel-compute-benchmark)
+[Streaming sales analytics](https://github.com/sheralisaleem/realtime-sales-analytics) · [Parallel computing benchmark](https://github.com/sheralisaleem/parallel-compute-benchmark)
